@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "username": "johndoe",
+    "role": "Frontend Developer",
+    "bio": "Passionate React developer building modern UI applications.",
+    "location": "Mumbai, India",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Tailwind CSS"
+    ],
+    "github": "https://github.com/johndoe",
+    "linkedin": "https://linkedin.com/in/johndoe",
+    "portfolio": "https://johndoe.dev",
+    "profileImage": "https://i.pravatar.cc/150?img=1",
+    "openToWork": true
+  },
+  {
+    "id": 2,
+    "name": "Sarah Smith",
+    "username": "sarahsmith",
+    "role": "Backend Developer",
+    "bio": "Node.js and API enthusiast.",
+    "location": "Pune, India",
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB"
+    ],
+    "github": "https://github.com/sarahsmith",
+    "linkedin": "https://linkedin.com/in/sarahsmith",
+    "portfolio": "https://sarah.dev",
+    "profileImage": "https://i.pravatar.cc/150?img=2",
+    "openToWork": false
+  },
+  {
+    "id": 3,
+    "name": "Mike Johnson",
+    "username": "mikejohnson",
+    "role": "Full Stack Developer",
+    "bio": "Building scalable full stack apps.",
+    "location": "Delhi, India",
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "github": "https://github.com/mikejohnson",
+    "linkedin": "https://linkedin.com/in/mikejohnson",
+    "portfolio": "https://mike.dev",
+    "profileImage": "https://i.pravatar.cc/150?img=3",
+    "openToWork": true
+  }
+]
